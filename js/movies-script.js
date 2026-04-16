@@ -57,22 +57,75 @@ const movies = [
     alt: "Her ses filmplakaten for It",
     placeholder: "It, 2017",
   },
-];  
+  {
+    id: 6,
+    titel: "The Hangover",
+    genre: "Comedy",
+    year: 2009,
+    duration: 1.4,
+    img: "img/the-hangover.webp",
+    url: "https://www.imdb.com/title/tt1119646/",
+    alt: "Her ses filmplakaten for The Hangover",
+    placeholder: "The Hangover, 2009",
+  },
+  {
+    id: 7,
+    titel: "The Conjuring",
+    genre: "Horror",
+    year: 2013,
+    duration: 1.52,
+    img: "img/the-conjuring.webp",
+    url: "https://www.imdb.com/title/tt1457767/",
+    alt: "Her ses filmplakaten for The Conjuring",
+    placeholder: "The Conjuring, 2013",
+  },
+  {
+    id: 8,
+    titel: "Interstellar",
+    genre: "Science-fiction",
+    year: 2014,
+    duration: 2.55,
+    img: "img/interstellar.jpg",
+    url: "https://www.imdb.com/title/tt0816692/",
+    alt: "Her ses filmplakaten for Interstellar",
+    placeholder: "Interstellar, 2014",
+  },
+  {
+    id: 9,
+    titel: "The Matrix",
+    genre: "Science-fiction",
+    year: 1999,
+    duration: 3.02,
+    img: "img/the-matrix.webp",
+    url: "https://www.imdb.com/title/tt0133093/",
+    alt: "Her ses filmplakaten for The Matrix",
+    placeholder: "The Matrix, 1999",
+  },
+  {
+    id: 10,
+    titel: "Pulp Fiction",
+    genre: "Drama",
+    year: 1994,
+    duration: 1.39,
+    img: "img/pulp-fiction.webp",
+    url: "https://www.imdb.com/title/tt0110912/",
+    alt: "Her ses filmplakaten for Pulp Fiction",
+    placeholder: "Pulp Fiction, 1994",
+  },
+];
 
-const moviesContainer = document.querySelector("#movies-container") 
+const moviesContainer = document.querySelector("#movies-container");
 
-function displayMovies(movieList)
-{
-    moviesContainer.innerHTML = "";
+function displayMovies(movieList) {
+  moviesContainer.innerHTML = "";
 
-    movies.forEach((movie) =>{
-        moviesContainer.innerHTML += `
-          <article>
+  movies.forEach((movie) => {
+    moviesContainer.innerHTML += `
+    <article>
             <h2>${movie.titel}</h2>
             <p>${movie.genre}</p>
             <p>${movie.year}</p>
             <p>${movie.duration}</p>
-          </article>
         <figure>
             <a 
             href="${movie.url}" 
@@ -84,8 +137,10 @@ function displayMovies(movieList)
             ${movie.placeholder}
         </figcaption>
         </figure>
+    </article>
+
         `;
-    })
+  });
 }
 
 displayMovies(movies);
